@@ -2,7 +2,7 @@
 
 ## Requis : 
 
-* [Node](https://nodejs.org/en/)
+* [Node](https://nodejs.org/en/) (surtout son gestionnaire de dépendances NPM)
 * [ng-cli](https://cli.angular.io/)
 
 ## Cloner le projet : 
