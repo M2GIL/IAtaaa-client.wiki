@@ -3,7 +3,7 @@
 ## Requis : 
 
 * [Node](https://nodejs.org/en/) (surtout son gestionnaire de dépendances NPM)
-* [ng-cli](https://cli.angular.io/)
+* [angular-cli](https://cli.angular.io/) installé en global
 
 ## Cloner le projet : 
 
@@ -14,5 +14,6 @@ git clone git@github.com:M2GIL/IAtaaa-client.git && cd IAtaaa-client
 ## Lancer le projet : 
 
 ```sh
+npm install
 ng serve
 ```
