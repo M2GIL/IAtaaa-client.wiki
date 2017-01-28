@@ -4,6 +4,7 @@ Pour contribuer au projet, installez le en local. La documentation est disponibl
 
 ## Contributeurs
 
+* Axelle Boucher
 * Pierre-Luc Blot
 * Yoann Fleury
-* Salim Saïd
+* Salim Saïdi
